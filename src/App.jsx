@@ -23,7 +23,7 @@ function App() {
             onHoverStart={() => setHoveredPart("country")}
             onHoverEnd={() => setHoveredPart(null)}
           >
-            +1
+            +237
           </motion.span>
           <motion.span
             className={`mr-2 ${
@@ -36,7 +36,7 @@ function App() {
             onHoverStart={() => setHoveredPart("area")}
             onHoverEnd={() => setHoveredPart(null)}
           >
-            (408)
+            (650)
           </motion.span>
           <motion.span
             className={`mr-2 ${
@@ -49,7 +49,7 @@ function App() {
             onHoverStart={() => setHoveredPart("number")}
             onHoverEnd={() => setHoveredPart(null)}
           >
-            995-1010
+            54-50-95
           </motion.span>
         </motion.div>
 
@@ -63,7 +63,7 @@ function App() {
           }}
           transition={{ type: "spring", stiffness: 300, damping: 20 }}
         >
-          <span className="text-md">🇺🇸</span>
+          <span className="text-md">CMR</span>
         </motion.div>
 
         {/* Area code hover effect */}
@@ -76,7 +76,7 @@ function App() {
           }}
           transition={{ type: "spring", stiffness: 300, damping: 20 }}
         >
-          <span className="text-md text-gray-400 font-semibold">San Jose</span>
+          <span className="text-md text-gray-400 font-semibold">MTN</span>
         </motion.div>
 
         {/* Number hover effect */}
